@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" viewBox="0 0 820 330" role="img" aria-label="SMT-AOI Vision">
+  <rect x="0.75" y="0.75" width="818.5" height="328.5" rx="18" fill="#1B231F" stroke="#3B4B42" stroke-width="1.5"/>
+  <text x="42" y="64" fill="#F2F1E8" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="44" font-weight="600" letter-spacing="-0.6">SMT-AOI Vision</text>
+  <text x="778" y="57" text-anchor="end" fill="#D4AF72" font-family="'JetBrains Mono', Consolas, monospace" font-size="16" font-weight="600" letter-spacing="0.8">INDUSTRIAL LINE</text>
+  <line x1="42" y1="84" x2="778" y2="84" stroke="#3B4B42" stroke-width="1.2"/>
+  <rect x="50" y="117" width="476" height="186" rx="12" fill="#000000" opacity=".07"/><rect x="46" y="112" width="476" height="186" rx="12" fill="#24302A" stroke="#3B4B42" stroke-width="2"/>
+  <rect x="68" y="134" width="96" height="62" rx="6" fill="#1F2924" stroke="#5F7C6B" stroke-width="1.6"/>
+  <rect x="80" y="148" width="26" height="12" rx="2" fill="#24302A" stroke="#5F7C6B" stroke-width="1.2"/>
+  <rect x="116" y="148" width="34" height="12" rx="2" fill="#24302A" stroke="#5F7C6B" stroke-width="1.2"/>
+  <circle cx="88" cy="178" r="4.5" fill="#5F7C6B"/><circle cx="108" cy="178" r="4.5" fill="#5F7C6B"/><line x1="122" y1="178" x2="150" y2="178" stroke="#5F7C6B" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="180" y="134" width="96" height="62" rx="6" fill="#3B3222" stroke="#D4AF72" stroke-width="2.4"/>
+  <rect x="192" y="148" width="26" height="12" rx="2" fill="#24302A" stroke="#D4AF72" stroke-width="1.2"/>
+  <rect x="228" y="148" width="34" height="12" rx="2" fill="#24302A" stroke="#D4AF72" stroke-width="1.2"/>
+  <circle cx="200" cy="178" r="4.5" fill="#D4AF72"/><circle cx="220" cy="178" r="4.5" fill="#5F7C6B"/><line x1="234" y1="178" x2="262" y2="178" stroke="#D4AF72" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="292" y="134" width="96" height="62" rx="6" fill="#1F2924" stroke="#5F7C6B" stroke-width="1.6"/>
+  <rect x="304" y="148" width="26" height="12" rx="2" fill="#24302A" stroke="#5F7C6B" stroke-width="1.2"/>
+  <rect x="340" y="148" width="34" height="12" rx="2" fill="#24302A" stroke="#5F7C6B" stroke-width="1.2"/>
+  <circle cx="312" cy="178" r="4.5" fill="#5F7C6B"/><circle cx="332" cy="178" r="4.5" fill="#5F7C6B"/><line x1="346" y1="178" x2="374" y2="178" stroke="#5F7C6B" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="404" y="134" width="96" height="62" rx="6" fill="#1F2924" stroke="#5F7C6B" stroke-width="1.6"/>
+  <rect x="416" y="148" width="26" height="12" rx="2" fill="#24302A" stroke="#5F7C6B" stroke-width="1.2"/>
+  <rect x="452" y="148" width="34" height="12" rx="2" fill="#24302A" stroke="#5F7C6B" stroke-width="1.2"/>
+  <circle cx="424" cy="178" r="4.5" fill="#5F7C6B"/><circle cx="444" cy="178" r="4.5" fill="#5F7C6B"/><line x1="458" y1="178" x2="486" y2="178" stroke="#5F7C6B" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="68" y="212" width="96" height="62" rx="6" fill="#1F2924" stroke="#5F7C6B" stroke-width="1.6"/>
+  <rect x="80" y="226" width="26" height="12" rx="2" fill="#24302A" stroke="#5F7C6B" stroke-width="1.2"/>
+  <rect x="116" y="226" width="34" height="12" rx="2" fill="#24302A" stroke="#5F7C6B" stroke-width="1.2"/>
+  <circle cx="88" cy="256" r="4.5" fill="#5F7C6B"/><circle cx="108" cy="256" r="4.5" fill="#5F7C6B"/><line x1="122" y1="256" x2="150" y2="256" stroke="#5F7C6B" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="180" y="212" width="96" height="62" rx="6" fill="#1F2924" stroke="#5F7C6B" stroke-width="1.6"/>
+  <rect x="192" y="226" width="26" height="12" rx="2" fill="#24302A" stroke="#5F7C6B" stroke-width="1.2"/>
+  <rect x="228" y="226" width="34" height="12" rx="2" fill="#24302A" stroke="#5F7C6B" stroke-width="1.2"/>
+  <circle cx="200" cy="256" r="4.5" fill="#5F7C6B"/><circle cx="220" cy="256" r="4.5" fill="#5F7C6B"/><line x1="234" y1="256" x2="262" y2="256" stroke="#5F7C6B" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="292" y="212" width="96" height="62" rx="6" fill="#1F2924" stroke="#5F7C6B" stroke-width="1.6"/>
+  <rect x="304" y="226" width="26" height="12" rx="2" fill="#24302A" stroke="#5F7C6B" stroke-width="1.2"/>
+  <rect x="340" y="226" width="34" height="12" rx="2" fill="#24302A" stroke="#5F7C6B" stroke-width="1.2"/>
+  <circle cx="312" cy="256" r="4.5" fill="#5F7C6B"/><circle cx="332" cy="256" r="4.5" fill="#5F7C6B"/><line x1="346" y1="256" x2="374" y2="256" stroke="#5F7C6B" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="404" y="212" width="96" height="62" rx="6" fill="#2B4236" stroke="#89C4AA" stroke-width="2.4"/>
+  <rect x="416" y="226" width="26" height="12" rx="2" fill="#24302A" stroke="#89C4AA" stroke-width="1.2"/>
+  <rect x="452" y="226" width="34" height="12" rx="2" fill="#24302A" stroke="#89C4AA" stroke-width="1.2"/>
+  <circle cx="424" cy="256" r="4.5" fill="#89C4AA"/><circle cx="444" cy="256" r="4.5" fill="#5F7C6B"/><line x1="458" y1="256" x2="486" y2="256" stroke="#89C4AA" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M228 124 V206 M170 165 H286" stroke="#D4AF72" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <rect x="552" y="117" width="226" height="186" rx="12" fill="#000000" opacity=".07"/><rect x="548" y="112" width="226" height="186" rx="12" fill="#24302A" stroke="#3B4B42" stroke-width="2"/>
+  <text x="570" y="144" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" fill="#89C4AA">CAD ALIGNMENT</text>
+  <text x="570" y="176" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="30" font-weight="600" fill="#F2F1E8">16 Layouts</text>
+  <line x1="570" y1="194" x2="752" y2="194" stroke="#3B4B42" stroke-width="1.4"/>
+  <text x="570" y="218" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" fill="#AEC0B5">BASELINE</text>
+  <rect x="570" y="226" width="180" height="11" rx="5.5" fill="#1F2924"/><rect x="570" y="226" width="54" height="11" rx="5.5" fill="#5F7C6B"/>
+  <text x="570" y="258" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" fill="#D4AF72">OPTIMIZED YOLO</text>
+  <rect x="570" y="266" width="180" height="11" rx="5.5" fill="#1F2924"/><rect x="570" y="266" width="162" height="11" rx="5.5" fill="#89C4AA"/>
+</svg>

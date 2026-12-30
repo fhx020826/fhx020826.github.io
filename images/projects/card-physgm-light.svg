@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" viewBox="0 0 820 330" role="img" aria-label="PhysGM on Ascend">
+  <rect x="0.75" y="0.75" width="818.5" height="328.5" rx="18" fill="#F6F3ED" stroke="#DCDFD5" stroke-width="1.5"/>
+  <text x="42" y="64" fill="#1E2B26" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="44" font-weight="600" letter-spacing="-0.6">PhysGM on Ascend</text>
+  <text x="778" y="57" text-anchor="end" fill="#A87634" font-family="'JetBrains Mono', Consolas, monospace" font-size="16" font-weight="600" letter-spacing="0.8">CANN SIG · PR #12</text>
+  <line x1="42" y1="84" x2="778" y2="84" stroke="#DCDFD5" stroke-width="1.2"/>
+  <rect x="50" y="119" width="176" height="178" rx="12" fill="#172B20" opacity=".07"/><rect x="46" y="114" width="176" height="178" rx="12" fill="#FFFEFB" stroke="#DCDFD5" stroke-width="2"/>
+  <rect x="64" y="132" width="62" height="22" rx="6" fill="#DDE9E2"/>
+  <text x="95" y="147" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="700" fill="#2E6F5E">GPU</text>
+  <text x="204" y="147" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="11" fill="#58675F">REF</text>
+  <rect x="68" y="172" width="36" height="24" rx="5" fill="#F2EFE8" stroke="#A8BEB2" stroke-width="1.6"/>
+  <rect x="114" y="172" width="36" height="24" rx="5" fill="#F2EFE8" stroke="#A8BEB2" stroke-width="1.6"/>
+  <rect x="160" y="172" width="36" height="24" rx="5" fill="#F2EFE8" stroke="#A8BEB2" stroke-width="1.6"/>
+  <rect x="68" y="206" width="36" height="24" rx="5" fill="#F2EFE8" stroke="#A8BEB2" stroke-width="1.6"/>
+  <rect x="114" y="206" width="36" height="24" rx="5" fill="#F2EFE8" stroke="#A8BEB2" stroke-width="1.6"/>
+  <rect x="160" y="206" width="36" height="24" rx="5" fill="#F2EFE8" stroke="#A8BEB2" stroke-width="1.6"/>
+  <rect x="68" y="240" width="36" height="24" rx="5" fill="#F2EFE8" stroke="#A8BEB2" stroke-width="1.6"/>
+  <rect x="114" y="240" width="36" height="24" rx="5" fill="#F2EFE8" stroke="#A8BEB2" stroke-width="1.6"/>
+  <rect x="160" y="240" width="36" height="24" rx="5" fill="#F2EFE8" stroke="#A8BEB2" stroke-width="1.6"/>
+  <rect x="256" y="113" width="316" height="190" rx="14" fill="#172B20" opacity=".07"/><rect x="252" y="108" width="316" height="190" rx="14" fill="#FFFEFB" stroke="#DCDFD5" stroke-width="2"/>
+  <line x1="276" y1="156" x2="544" y2="156" stroke="#DCDFD5" stroke-width="1.2"/>
+  <line x1="276" y1="194" x2="544" y2="194" stroke="#DCDFD5" stroke-width="1.2"/>
+  <line x1="276" y1="232" x2="544" y2="232" stroke="#DCDFD5" stroke-width="1.2"/>
+  <line x1="276" y1="266" x2="544" y2="266" stroke="#DCDFD5" stroke-width="1.2"/>
+  <path d="M282 142 C334 176, 392 214, 448 238 C488 254, 518 260, 540 262" fill="none" stroke="#2E6F5E" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M282 145 C334 179, 392 216, 448 240 C488 255.5, 518 261.5, 540 263.5" fill="none" stroke="#A87634" stroke-width="2.4" stroke-dasharray="6 4" stroke-linecap="round"/>
+  <rect x="378" y="124" width="166" height="24" rx="12" fill="#F5ECD8"/>
+  <text x="461" y="140" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="600" fill="#A87634">ΔLoss 0.000475</text>
+  <rect x="276" y="124" width="92" height="24" rx="12" fill="#DDE9E2"/>
+  <text x="322" y="140" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="600" fill="#2E6F5E">300 STEPS</text>
+  <text x="544" y="286" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#58675F">ΔPSNR 0.0145 dB · PR #12</text>
+  <rect x="602" y="119" width="176" height="178" rx="12" fill="#172B20" opacity=".07"/><rect x="598" y="114" width="176" height="178" rx="12" fill="#FFFEFB" stroke="#DCDFD5" stroke-width="2"/>
+  <rect x="616" y="132" width="106" height="22" rx="6" fill="#F5ECD8"/>
+  <text x="669" y="147" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="700" fill="#A87634">ASCEND NPU</text>
+  <rect x="620" y="172" width="36" height="24" rx="5" fill="#DDE9E2" stroke="#2E6F5E" stroke-width="1.6"/>
+  <rect x="666" y="172" width="36" height="24" rx="5" fill="#F2EFE8" stroke="#2E6F5E" stroke-width="1.6"/>
+  <rect x="712" y="172" width="36" height="24" rx="5" fill="#DDE9E2" stroke="#2E6F5E" stroke-width="1.6"/>
+  <rect x="620" y="206" width="36" height="24" rx="5" fill="#F2EFE8" stroke="#2E6F5E" stroke-width="1.6"/>
+  <rect x="666" y="206" width="36" height="24" rx="5" fill="#DDE9E2" stroke="#2E6F5E" stroke-width="1.6"/>
+  <rect x="712" y="206" width="36" height="24" rx="5" fill="#F2EFE8" stroke="#2E6F5E" stroke-width="1.6"/>
+  <rect x="620" y="240" width="36" height="24" rx="5" fill="#DDE9E2" stroke="#2E6F5E" stroke-width="1.6"/>
+  <rect x="666" y="240" width="36" height="24" rx="5" fill="#F2EFE8" stroke="#2E6F5E" stroke-width="1.6"/>
+  <rect x="712" y="240" width="36" height="24" rx="5" fill="#DDE9E2" stroke="#2E6F5E" stroke-width="1.6"/>
+  <path d="M224 203 H250 M570 203 H596" stroke="#2E6F5E" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="250" cy="203" r="4" fill="#2E6F5E"/><circle cx="570" cy="203" r="4" fill="#A87634"/>
+</svg>

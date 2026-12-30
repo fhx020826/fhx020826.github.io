@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" viewBox="0 0 820 330" role="img" aria-label="Humanoid Planning">
+  <rect x="0.75" y="0.75" width="818.5" height="328.5" rx="18" fill="#1B231F" stroke="#3B4B42" stroke-width="1.5"/>
+  <text x="42" y="64" fill="#F2F1E8" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="44" font-weight="600" letter-spacing="-0.6">Humanoid Planning</text>
+  <text x="778" y="57" text-anchor="end" fill="#D4AF72" font-family="'JetBrains Mono', Consolas, monospace" font-size="16" font-weight="600" letter-spacing="0.8">CHALLENGE CUP · #1</text>
+  <line x1="42" y1="84" x2="778" y2="84" stroke="#3B4B42" stroke-width="1.2"/>
+  <path d="M98 274 C210 296, 320 296, 410 274 C500 252, 610 252, 722 274" fill="none" stroke="#5F7C6B" stroke-width="2" stroke-dasharray="6 6"/>
+  <rect x="50" y="121" width="164" height="132" rx="12" fill="#000000" opacity=".07"/><rect x="46" y="116" width="164" height="132" rx="12" fill="#24302A" stroke="#3B4B42" stroke-width="2"/>
+  <rect x="62" y="132" width="44" height="22" rx="11" fill="#2B4236"/>
+  <text x="84" y="147" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="600" fill="#89C4AA">01</text>
+  <text x="194" y="147" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="600" fill="#AEC0B5">WALK</text>
+  <path d="M66 200 Q92 172 118 200 T170 200 L190 190" fill="none" stroke="#89C4AA" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="118" cy="200" r="4.5" fill="#D4AF72"/><circle cx="170" cy="200" r="4.5" fill="#89C4AA"/>
+  <line x1="62" y1="232" x2="194" y2="232" stroke="#3B4B42" stroke-width="2"/>
+  <line x1="62" y1="232" x2="194" y2="232" stroke="#89C4AA" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M212 182 H232 M227 177 L232 182 L227 187" fill="none" stroke="#89C4AA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="238" y="133" width="164" height="132" rx="12" fill="#000000" opacity=".07"/><rect x="234" y="128" width="164" height="132" rx="12" fill="#24302A" stroke="#3B4B42" stroke-width="2"/>
+  <rect x="250" y="144" width="44" height="22" rx="11" fill="#2B4236"/>
+  <text x="272" y="159" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="600" fill="#89C4AA">02</text>
+  <text x="382" y="159" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="600" fill="#AEC0B5">GRASP</text>
+  <path d="M316 182 V196 M288 224 L298 198 H334 L344 224" fill="none" stroke="#89C4AA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="304" y="212" width="24" height="20" rx="4" fill="#3B3222" stroke="#D4AF72" stroke-width="2"/>
+  <line x1="250" y1="244" x2="382" y2="244" stroke="#3B4B42" stroke-width="2"/>
+  <line x1="250" y1="244" x2="382" y2="244" stroke="#89C4AA" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M400 194 H420 M415 189 L420 194 L415 199" fill="none" stroke="#89C4AA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="426" y="121" width="164" height="132" rx="12" fill="#000000" opacity=".07"/><rect x="422" y="116" width="164" height="132" rx="12" fill="#24302A" stroke="#3B4B42" stroke-width="2"/>
+  <rect x="438" y="132" width="44" height="22" rx="11" fill="#2B4236"/>
+  <text x="460" y="147" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="600" fill="#89C4AA">03</text>
+  <text x="570" y="147" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="600" fill="#AEC0B5">CARRY</text>
+  <rect x="456" y="182" width="96" height="18" rx="5" fill="#2B4236" stroke="#89C4AA" stroke-width="2"/>
+  <path d="M446 218 H562" stroke="#5F7C6B" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="478" cy="218" r="5" fill="#89C4AA"/><circle cx="530" cy="218" r="5" fill="#89C4AA"/>
+  <line x1="438" y1="232" x2="570" y2="232" stroke="#3B4B42" stroke-width="2"/>
+  <line x1="438" y1="232" x2="570" y2="232" stroke="#89C4AA" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M588 182 H608 M603 177 L608 182 L603 187" fill="none" stroke="#89C4AA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="614" y="133" width="164" height="132" rx="12" fill="#000000" opacity=".07"/><rect x="610" y="128" width="164" height="132" rx="12" fill="#24302A" stroke="#3B4B42" stroke-width="2"/>
+  <rect x="626" y="144" width="44" height="22" rx="11" fill="#3B3222"/>
+  <text x="648" y="159" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="600" fill="#D4AF72">04</text>
+  <text x="758" y="159" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" font-weight="600" fill="#AEC0B5">PLACE</text>
+  <rect x="646" y="188" width="92" height="44" rx="8" fill="#3B3222" stroke="#D4AF72" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M678 211 L689 222 L709 200" fill="none" stroke="#D4AF72" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="626" y1="244" x2="758" y2="244" stroke="#3B4B42" stroke-width="2"/>
+  <line x1="626" y1="244" x2="758" y2="244" stroke="#D4AF72" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M700 264 V288 Q700 298 690 298 H130 Q120 298 120 288 V256" fill="none" stroke="#89C4AA" stroke-width="2" stroke-linecap="round"/>
+  <path d="M114 263 L120 256 L126 263" fill="none" stroke="#89C4AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="312" y="285" width="196" height="24" rx="12" fill="#24302A" stroke="#3B4B42" stroke-width="1.5"/>
+  <text x="410" y="301" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" font-weight="600" fill="#89C4AA">CLOSED-LOOP VERIFIER</text>
+</svg>
